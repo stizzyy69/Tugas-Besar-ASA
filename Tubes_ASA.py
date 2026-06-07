@@ -23,7 +23,7 @@ n_paket = len(nama_paket)
 def greedy():
     print("\n===HASIL GREEDY===")
 
-    # Bikin array gabungan agar gambang di sort berdasarkan rasio
+    # Bikin array gabungan agar gampang di sort berdasarkan rasio
     data_gabungan = []
     for i in range (n_paket):
         rasio = rating[i] / harga[i]
@@ -111,7 +111,7 @@ def hill_climbing():
 
     while True:
         rating_tetangga_terbaik = rating_sekarang
-        harga_tetanga_terbaik = harga_sekarang
+        harga_tetangga_terbaik = harga_sekarang
         state_tetangga_terbaik = state_sekarang[:]
 
         ada_yang_lebih_baik = False
@@ -126,7 +126,7 @@ def hill_climbing():
             # Syarat pindah: budget harus cukup & ratingnya harus lebih besar
             if h_baru <= budget and r_baru > rating_tetangga_terbaik:
                 rating_tetangga_terbaik = r_baru
-                harga_tetanga_terbaik = h_baru
+                harga_tetangga_terbaik = h_baru
                 state_tetangga_terbaik = state_baru[:]
                 ada_yang_lebih_baik = True
 
@@ -134,7 +134,7 @@ def hill_climbing():
         if ada_yang_lebih_baik:
             state_sekarang = state_tetangga_terbaik
             rating_sekarang = rating_tetangga_terbaik
-            harga_sekarang = harga_tetanga_terbaik
+            harga_sekarang = harga_tetangga_terbaik
         else:
             # Kalau mentok (gk ada tetangga yg lebih bagus, berarti udah di puncak)
             break
