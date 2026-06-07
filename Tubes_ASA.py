@@ -78,7 +78,7 @@ def rekursif_backtrack(index, total_harga, total_rating, pilihan_sementara):
     pilihan_sementara.pop()
     rekursif_backtrack(index + 1, total_harga, total_rating, pilihan_sementara)
 
-def backtrack():
+def backtracking():
     global rating_terbaik, harga_terbaik, pilihan_terbaik
 
     rating_terbaik = 0
@@ -148,5 +148,5 @@ def hill_climbing():
 
 # Jalankan program
 greedy()
-backtrack()
+backtracking()
 hill_climbing()
